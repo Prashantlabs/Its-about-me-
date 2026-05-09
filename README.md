@@ -15,7 +15,7 @@ Email Me 👉 ✉️ **prabhatpk86046@gmail.com** For Collaboration/Project or A
 ## 🔗 I am a Student. 😊😊
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Prashantlabs-cmd&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=Prashantlabs&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 
 ## 🌐 Socials:
